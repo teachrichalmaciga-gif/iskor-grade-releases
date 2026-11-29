@@ -1,14 +1,14 @@
 {
-  "version": "1.2.8",
-  "date": "2026-11-27",
+  "version": "1.2.9",
+  "date": "2026-11-30",
   "notes": [
+    "ECR import no longer fails because of a name without a comma; check and correct guessed names before importing",
     "The server's first start can no longer leave a broken database if it is cut short",
-    "Answer key numbered down two columns (1-20 left, 21-40 right)",
-    "Type a new Section on an assessment; answer sheets 4 per A4 page"
+    "Answer key numbered down two columns; type a new Section; answer sheets 4 per A4 page"
   ],
-  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.2.8",
-  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.2.8/ISKOR-GRADE-Server-Setup-1.2.8.exe",
-  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.2.8/ISKOR-GRADE-Setup-1.2.8.exe",
-  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.2.8/ISKOR-GRADE-1.2.8.apk",
+  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.2.9",
+  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.2.9/ISKOR-GRADE-Server-Setup-1.2.9.exe",
+  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.2.9/ISKOR-GRADE-Setup-1.2.9.exe",
+  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.2.9/ISKOR-GRADE-1.2.9.apk",
   "min_phone_version": "1.1.1"
 }
