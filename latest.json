@@ -1,14 +1,14 @@
 {
-  "version": "1.3.3",
+  "version": "1.3.4",
   "date": "2026-12-10",
   "notes": [
-    "Bagong SF9 Grades: ilipat ang Term Grade mula sa ECR papunta sa SF9 workbook, may preview at backup",
+    "Sex at Birthdate ng mga bata, at SF9 Grades Step 1: pupils at school info sa INPUT DATA ng SF9",
     "Walang binago sa pagbasa ng answer sheet"
   ],
-  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.3.3",
-  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.3/ISKOR-GRADE-Server-Setup-1.3.3.exe",
-  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.3/ISKOR-GRADE-Setup-1.3.3.exe",
-  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.3/ISKOR-GRADE-1.3.3.apk",
+  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.3.4",
+  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.4/ISKOR-GRADE-Server-Setup-1.3.4.exe",
+  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.4/ISKOR-GRADE-Setup-1.3.4.exe",
+  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.4/ISKOR-GRADE-1.3.4.apk",
   "min_phone_version": null,
   "policy": "ISKORP1.eyJ2IjoxLCJraWQiOiJrMSIsInR5cGUiOiJwb2xpY3kiLCJmcmVlX3NjYW5zX3Blcl9tb250aCI6ODAwLCJsaW1pdF9lbmFibGVkIjp0cnVlLCJpc3N1ZWQiOiIyMDI2LTEyLTA1VDEyOjEyOjQzLjI3MloifQ.I8GHdqMqFSCJEFm7IGcB4e-kD7u4m655WxRE3l-yTYNbi529FSz1mgeBhZdnMXCHkvM7mgzpL_S_xSB0-wNTAg"
 }
