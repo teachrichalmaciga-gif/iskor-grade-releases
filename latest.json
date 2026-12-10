@@ -1,14 +1,14 @@
 {
-  "version": "1.3.1",
-  "date": "2026-12-05",
+  "version": "1.3.2",
+  "date": "2026-12-10",
   "notes": [
-    "Phone scanner: mas malakas na pagbasa ng sagot, tama na ang dobleng marka at walang marka",
-    "Laging nakikita ang Save at Retake sa pagrepaso bago i-save"
+    "Bagong Feedback Wall: mag-iwan ng feedback (optional ang pangalan); ang owner lang ang makakapag-hide",
+    "Mga ayos sa seguridad ng pagbabahagi ng LRN at ng phone"
   ],
-  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.3.1",
-  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.1/ISKOR-GRADE-Server-Setup-1.3.1.exe",
-  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.1/ISKOR-GRADE-Setup-1.3.1.exe",
-  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.1/ISKOR-GRADE-1.3.1.apk",
+  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.3.2",
+  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.2/ISKOR-GRADE-Server-Setup-1.3.2.exe",
+  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.2/ISKOR-GRADE-Setup-1.3.2.exe",
+  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.2/ISKOR-GRADE-1.3.2.apk",
   "min_phone_version": null,
   "policy": "ISKORP1.eyJ2IjoxLCJraWQiOiJrMSIsInR5cGUiOiJwb2xpY3kiLCJmcmVlX3NjYW5zX3Blcl9tb250aCI6ODAwLCJsaW1pdF9lbmFibGVkIjp0cnVlLCJpc3N1ZWQiOiIyMDI2LTEyLTA1VDEyOjEyOjQzLjI3MloifQ.I8GHdqMqFSCJEFm7IGcB4e-kD7u4m655WxRE3l-yTYNbi529FSz1mgeBhZdnMXCHkvM7mgzpL_S_xSB0-wNTAg"
 }
