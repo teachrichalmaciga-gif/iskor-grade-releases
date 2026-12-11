@@ -1,15 +1,16 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "date": "2026-12-11",
   "notes": [
-    "Checklist na 'Ready na ba ang SF9?' bago mag-print",
-    "Print o Save as PDF ng report card ng buong klase (isang A4 bawat bata)",
+    "ISKOR grade template: isang Excel file para sa grades ng lahat ng subject (SF9 Grades)",
+    "Simpleng Excel grade list (subject, pangalan, grade) bilang source ng SF9 Grades",
+    "Piliin muna ang Term bago magdagdag ng grades",
     "Walang binago sa pagbasa ng answer sheet"
   ],
-  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.3.6",
-  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.6/ISKOR-GRADE-Server-Setup-1.3.6.exe",
-  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.6/ISKOR-GRADE-Setup-1.3.6.exe",
-  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.6/ISKOR-GRADE-1.3.6.apk",
+  "page": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/tag/v1.3.7",
+  "server_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.7/ISKOR-GRADE-Server-Setup-1.3.7.exe",
+  "desktop_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.7/ISKOR-GRADE-Setup-1.3.7.exe",
+  "apk_url": "https://github.com/teachrichalmaciga-gif/iskor-grade-releases/releases/download/v1.3.7/ISKOR-GRADE-1.3.7.apk",
   "min_phone_version": null,
   "policy": "ISKORP1.eyJ2IjoxLCJraWQiOiJrMSIsInR5cGUiOiJwb2xpY3kiLCJmcmVlX3NjYW5zX3Blcl9tb250aCI6ODAwLCJsaW1pdF9lbmFibGVkIjp0cnVlLCJpc3N1ZWQiOiIyMDI2LTEyLTA1VDEyOjEyOjQzLjI3MloifQ.I8GHdqMqFSCJEFm7IGcB4e-kD7u4m655WxRE3l-yTYNbi529FSz1mgeBhZdnMXCHkvM7mgzpL_S_xSB0-wNTAg"
 }
